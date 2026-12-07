@@ -1,6 +1,6 @@
 # SFMB-Beta-GameThemes-for-Demo-2.1
 My contribution to SFMB Restored Mod
-The themes here are almost exact replicas of the themes from beta
+<p>The themes here are almost exact replicas of the themes from beta
 
 You can join their server at https://discord.gg/ZDue6ukXMM
 
